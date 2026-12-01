@@ -28,7 +28,7 @@
     "@huggingface/transformers": "^4.3.2",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "age-encryption": "^0.3.1",
-    "croner": "^10.0.1",
+    "croner": "^11.0.1",
     "express": "^5.3.0",
     "imapflow": "^2.11.0",
     "mailparser": "^3.14.3",
