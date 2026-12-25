@@ -31,7 +31,7 @@
     "croner": "^10.0.1",
     "express": "^5.3.0",
     "imapflow": "^2.11.0",
-    "mailparser": "^3.14.3",
+    "mailparser": "^3.15.12",
     "nodemailer": "^10.5.0",
     "openai": "^7.56.0",
     "re2-wasm": "^1.0.2",
